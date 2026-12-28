@@ -1,7 +1,7 @@
 include .project-settings.env
 
-GOLANGCI_LINT_VERSION ?= v2.15.0
-GO_VERSION ?= 1.27.3
+GOLANGCI_LINT_VERSION ?= v2.16.0
+GO_VERSION ?= 1.27.5
 GCI_PREFIX ?= github.com/hyp3rd/ewrap
 PROTO_ENABLED ?= true
 
